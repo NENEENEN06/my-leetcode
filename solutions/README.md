@@ -4,13 +4,13 @@
 
 <!-- leetcode-index:start -->
 
-**共 73 道题** · Easy 23 · Medium 43 · Hard 7
+**共 74 道题** · Easy 24 · Medium 43 · Hard 7
 
 ## 快速跳转
 
-**按难度**：[Easy 23](#easy--23-题) · [Medium 43](#medium--43-题) · [Hard 7](#hard--7-题)
+**按难度**：[Easy 24](#easy--24-题) · [Medium 43](#medium--43-题) · [Hard 7](#hard--7-题)
 
-**按算法**：[Array 40](#array--40-题) · [Math 22](#math--22-题) · [String 22](#string--22-题) · [Dynamic Programming 11](#dynamic-programming--11-题) · [Hash Table 11](#hash-table--11-题) · [Sorting 10](#sorting--10-题) · [Stack 9](#stack--9-题) · [Greedy 8](#greedy--8-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 5](#depth-first-search--5-题) · [Enumeration 5](#enumeration--5-题) · [Binary Search 4](#binary-search--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Prefix Sum 3](#prefix-sum--3-题) · [Simulation 3](#simulation--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Two Pointers 2](#two-pointers--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题)
+**按算法**：[Array 40](#array--40-题) · [String 23](#string--23-题) · [Math 22](#math--22-题) · [Dynamic Programming 11](#dynamic-programming--11-题) · [Hash Table 11](#hash-table--11-题) · [Sorting 10](#sorting--10-题) · [Stack 9](#stack--9-题) · [Greedy 8](#greedy--8-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 5](#depth-first-search--5-题) · [Enumeration 5](#enumeration--5-题) · [Binary Search 4](#binary-search--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Prefix Sum 3](#prefix-sum--3-题) · [Simulation 3](#simulation--3-题) · [Two Pointers 3](#two-pointers--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题)
 
 > 找某题：浏览器里 `Ctrl+F` 直接搜题号（如 `0835`），或点下表里的题号进入题解。
 
@@ -86,17 +86,18 @@
 | [3871](3871-count-commas-in-range-ii/README.md) | Count Commas in Range II | Medium | Math |
 | [3875](3875-construct-uniform-parity-array-i/README.md) | Construct Uniform Parity Array I | Easy | Array, Math |
 | [3876](3876-construct-uniform-parity-array-ii/README.md) | Construct Uniform Parity Array II | Medium | Array, Math |
+| [3884](3884-first-matching-character-from-both-ends/README.md) | First Matching Character From Both Ends | Easy | Two Pointers, String |
 | [3886](3886-sum-of-sortable-integers/README.md) | Sum of Sortable Integers | Hard | Array, Math, Sorting, Enumeration |
 | [3903](3903-smallest-stable-index-i/README.md) | Smallest Stable Index I | Easy | Array, Prefix Sum |
 | [3904](3904-smallest-stable-index-ii/README.md) | Smallest Stable Index II | Medium | Array, Prefix/Suffix Preprocessing |
 | [3942](3942-minimum-operations-to-sort-a-permutation/README.md) | Minimum Operations to Sort a Permutation | Medium | Array |
 | [3963](3963-create-grid-with-exactly-one-path/README.md) | Create Grid With Exactly One Path | Easy | Matrix |
 
-共 73 道题。
+共 74 道题。
 
 ## 按难度
 
-### Easy · 23 题
+### Easy · 24 题
 
 - [0001](1-two-sum/README.md) Two Sum · Array, Hash Table
 - [0020](0020-valid-parentheses/README.md) Valid Parentheses · String, Stack
@@ -119,6 +120,7 @@
 - [3736](3736-minimum-moves-to-equal-array-elements-iii/README.md) Minimum Moves to Equal Array Elements III · Array, Math
 - [3870](3870-count-commas-in-range/README.md) Count Commas in Range · Math
 - [3875](3875-construct-uniform-parity-array-i/README.md) Construct Uniform Parity Array I · Array, Math
+- [3884](3884-first-matching-character-from-both-ends/README.md) First Matching Character From Both Ends · Two Pointers, String
 - [3903](3903-smallest-stable-index-i/README.md) Smallest Stable Index I · Array, Prefix Sum
 - [3963](3963-create-grid-with-exactly-one-path/README.md) Create Grid With Exactly One Path · Matrix
 
@@ -223,6 +225,32 @@
 - [3904](3904-smallest-stable-index-ii/README.md) Smallest Stable Index II · Medium
 - [3942](3942-minimum-operations-to-sort-a-permutation/README.md) Minimum Operations to Sort a Permutation · Medium
 
+### String · 23 题
+
+- [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Medium
+- [0020](0020-valid-parentheses/README.md) Valid Parentheses · Easy
+- [0022](0022-generate-parentheses/README.md) Generate Parentheses · Medium
+- [0115](0115-distinct-subsequences/README.md) Distinct Subsequences · Hard
+- [0856](0856-score-of-parentheses/README.md) Score of Parentheses · Medium
+- [0921](0921-minimum-add-to-make-parentheses-valid/README.md) Minimum Add to Make Parentheses Valid · Medium
+- [0940](0940-distinct-subsequences-ii/README.md) Distinct Subsequences II · Hard
+- [1021](1021-remove-outermost-parentheses/README.md) Remove Outermost Parentheses · Easy
+- [1111](1111-maximum-nesting-depth-of-two-valid-parentheses-strings/README.md) Maximum Nesting Depth of Two Valid Parentheses Strings · Medium
+- [1190](1190-reverse-substrings-between-each-pair-of-parentheses/README.md) Reverse Substrings Between Each Pair of Parentheses · Medium
+- [1541](1541-minimum-insertions-to-balance-a-parentheses-string/README.md) Minimum Insertions to Balance a Parentheses String · Medium
+- [1614](1614-maximum-nesting-depth-of-the-parentheses/README.md) Maximum Nesting Depth of the Parentheses · Easy
+- [1807](1807-evaluate-the-bracket-pairs-of-a-string/README.md) Evaluate the Bracket Pairs of a String · Medium
+- [2124](2124-check-if-all-as-appears-before-all-bs/README.md) Check if All A's Appears Before All B's · Easy
+- [2243](2243-calculate-digit-sum-of-a-string/README.md) Calculate Digit Sum of a String · Easy
+- [2409](2409-count-days-spent-together/README.md) Count Days Spent Together · Easy
+- [2914](2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) Minimum Number of Changes to Make Binary String Beautiful · Medium
+- [3121](3121-count-the-number-of-special-characters-ii/README.md) Count the Number of Special Characters II · Medium
+- [3331](3331-find-subtree-sizes-after-changes/README.md) Find Subtree Sizes After Changes · Medium
+- [3498](3498-reverse-degree-of-a-string/README.md) Reverse Degree of a String · Easy
+- [3499](3499-maximize-active-section-with-trade-i/README.md) Maximize Active Section with Trade I · Medium
+- [3863](3863-minimum-operations-to-sort-a-string/README.md) Minimum Operations to Sort a String · Medium
+- [3884](3884-first-matching-character-from-both-ends/README.md) First Matching Character From Both Ends · Easy
+
 ### Math · 22 题
 
 - [0002](0002-add-two-numbers/README.md) Add Two Numbers · Medium
@@ -247,31 +275,6 @@
 - [3875](3875-construct-uniform-parity-array-i/README.md) Construct Uniform Parity Array I · Easy
 - [3876](3876-construct-uniform-parity-array-ii/README.md) Construct Uniform Parity Array II · Medium
 - [3886](3886-sum-of-sortable-integers/README.md) Sum of Sortable Integers · Hard
-
-### String · 22 题
-
-- [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Medium
-- [0020](0020-valid-parentheses/README.md) Valid Parentheses · Easy
-- [0022](0022-generate-parentheses/README.md) Generate Parentheses · Medium
-- [0115](0115-distinct-subsequences/README.md) Distinct Subsequences · Hard
-- [0856](0856-score-of-parentheses/README.md) Score of Parentheses · Medium
-- [0921](0921-minimum-add-to-make-parentheses-valid/README.md) Minimum Add to Make Parentheses Valid · Medium
-- [0940](0940-distinct-subsequences-ii/README.md) Distinct Subsequences II · Hard
-- [1021](1021-remove-outermost-parentheses/README.md) Remove Outermost Parentheses · Easy
-- [1111](1111-maximum-nesting-depth-of-two-valid-parentheses-strings/README.md) Maximum Nesting Depth of Two Valid Parentheses Strings · Medium
-- [1190](1190-reverse-substrings-between-each-pair-of-parentheses/README.md) Reverse Substrings Between Each Pair of Parentheses · Medium
-- [1541](1541-minimum-insertions-to-balance-a-parentheses-string/README.md) Minimum Insertions to Balance a Parentheses String · Medium
-- [1614](1614-maximum-nesting-depth-of-the-parentheses/README.md) Maximum Nesting Depth of the Parentheses · Easy
-- [1807](1807-evaluate-the-bracket-pairs-of-a-string/README.md) Evaluate the Bracket Pairs of a String · Medium
-- [2124](2124-check-if-all-as-appears-before-all-bs/README.md) Check if All A's Appears Before All B's · Easy
-- [2243](2243-calculate-digit-sum-of-a-string/README.md) Calculate Digit Sum of a String · Easy
-- [2409](2409-count-days-spent-together/README.md) Count Days Spent Together · Easy
-- [2914](2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) Minimum Number of Changes to Make Binary String Beautiful · Medium
-- [3121](3121-count-the-number-of-special-characters-ii/README.md) Count the Number of Special Characters II · Medium
-- [3331](3331-find-subtree-sizes-after-changes/README.md) Find Subtree Sizes After Changes · Medium
-- [3498](3498-reverse-degree-of-a-string/README.md) Reverse Degree of a String · Easy
-- [3499](3499-maximize-active-section-with-trade-i/README.md) Maximize Active Section with Trade I · Medium
-- [3863](3863-minimum-operations-to-sort-a-string/README.md) Minimum Operations to Sort a String · Medium
 
 ### Dynamic Programming · 11 题
 
@@ -402,6 +405,12 @@
 - [3360](3360-stone-removal-game/README.md) Stone Removal Game · Easy
 - [3498](3498-reverse-degree-of-a-string/README.md) Reverse Degree of a String · Easy
 
+### Two Pointers · 3 题
+
+- [1385](1385-find-the-distance-value-between-two-arrays/README.md) Find the Distance Value Between Two Arrays · Easy
+- [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) Maximum Twin Sum of a Linked List · Medium
+- [3884](3884-first-matching-character-from-both-ends/README.md) First Matching Character From Both Ends · Easy
+
 ### Union-Find · 3 题
 
 - [1254](1254-number-of-closed-islands/README.md) Number of Closed Islands · Medium
@@ -427,11 +436,6 @@
 
 - [2265](2265-count-nodes-equal-to-average-of-subtree/README.md) Count Nodes Equal to Average of Subtree · Medium
 - [3331](3331-find-subtree-sizes-after-changes/README.md) Find Subtree Sizes After Changes · Medium
-
-### Two Pointers · 2 题
-
-- [1385](1385-find-the-distance-value-between-two-arrays/README.md) Find the Distance Value Between Two Arrays · Easy
-- [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) Maximum Twin Sum of a Linked List · Medium
 
 ### Backtracking · 1 题
 

@@ -4,13 +4,13 @@
 
 <!-- leetcode-index:start -->
 
-**共 74 道题** · Easy 24 · Medium 43 · Hard 7
+**共 75 道题** · Easy 24 · Medium 44 · Hard 7
 
 ## 快速跳转
 
-**按难度**：[Easy 24](#easy--24-题) · [Medium 43](#medium--43-题) · [Hard 7](#hard--7-题)
+**按难度**：[Easy 24](#easy--24-题) · [Medium 44](#medium--44-题) · [Hard 7](#hard--7-题)
 
-**按算法**：[Array 40](#array--40-题) · [String 23](#string--23-题) · [Math 22](#math--22-题) · [Dynamic Programming 11](#dynamic-programming--11-题) · [Hash Table 11](#hash-table--11-题) · [Sorting 10](#sorting--10-题) · [Stack 9](#stack--9-题) · [Greedy 8](#greedy--8-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 5](#depth-first-search--5-题) · [Enumeration 5](#enumeration--5-题) · [Binary Search 4](#binary-search--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Prefix Sum 3](#prefix-sum--3-题) · [Simulation 3](#simulation--3-题) · [Two Pointers 3](#two-pointers--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题)
+**按算法**：[Array 40](#array--40-题) · [String 24](#string--24-题) · [Math 22](#math--22-题) · [Dynamic Programming 11](#dynamic-programming--11-题) · [Hash Table 11](#hash-table--11-题) · [Sorting 10](#sorting--10-题) · [Stack 10](#stack--10-题) · [Greedy 8](#greedy--8-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 5](#depth-first-search--5-题) · [Enumeration 5](#enumeration--5-题) · [Binary Search 4](#binary-search--4-题) · [Simulation 4](#simulation--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Prefix Sum 3](#prefix-sum--3-题) · [Two Pointers 3](#two-pointers--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题)
 
 > 找某题：浏览器里 `Ctrl+F` 直接搜题号（如 `0835`），或点下表里的题号进入题解。
 
@@ -72,6 +72,7 @@
 | [3524](3524-find-x-value-of-array-i/README.md) | Find X Value of Array I | Medium | Array, Dynamic Programming, Math |
 | [3550](3550-smallest-index-with-digit-sum-equal-to-index/README.md) | Smallest Index With Digit Sum Equal to Index | Easy | Array, Math |
 | [3551](3551-minimum-swaps-to-sort-by-digit-sum/README.md) | Minimum Swaps to Sort by Digit Sum | Medium | Array, Hash Table, Sorting |
+| [3561](3561-resulting-string-after-adjacent-removals/README.md) | Resulting String After Adjacent Removals | Medium | String, Stack, Simulation |
 | [3568](3568-minimum-moves-to-clean-the-classroom/README.md) | Minimum Moves to Clean the Classroom | Medium | BFS, Bit Manipulation, Array, Matrix |
 | [3619](3619-count-islands-with-total-value-divisible-by-k/README.md) | Count Islands With Total Value Divisible by K | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | [3644](3644-maximum-k-to-sort-a-permutation/README.md) | Maximum K to Sort a Permutation | Medium | Array, Bit Manipulation |
@@ -93,7 +94,7 @@
 | [3942](3942-minimum-operations-to-sort-a-permutation/README.md) | Minimum Operations to Sort a Permutation | Medium | Array |
 | [3963](3963-create-grid-with-exactly-one-path/README.md) | Create Grid With Exactly One Path | Easy | Matrix |
 
-共 74 道题。
+共 75 道题。
 
 ## 按难度
 
@@ -124,7 +125,7 @@
 - [3903](3903-smallest-stable-index-i/README.md) Smallest Stable Index I · Array, Prefix Sum
 - [3963](3963-create-grid-with-exactly-one-path/README.md) Create Grid With Exactly One Path · Matrix
 
-### Medium · 43 题
+### Medium · 44 题
 
 - [0002](0002-add-two-numbers/README.md) Add Two Numbers · Linked List, Math, Recursion
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Hash Table, String, Sliding Window
@@ -156,6 +157,7 @@
 - [3499](3499-maximize-active-section-with-trade-i/README.md) Maximize Active Section with Trade I · String, Enumeration
 - [3524](3524-find-x-value-of-array-i/README.md) Find X Value of Array I · Array, Dynamic Programming, Math
 - [3551](3551-minimum-swaps-to-sort-by-digit-sum/README.md) Minimum Swaps to Sort by Digit Sum · Array, Hash Table, Sorting
+- [3561](3561-resulting-string-after-adjacent-removals/README.md) Resulting String After Adjacent Removals · String, Stack, Simulation
 - [3568](3568-minimum-moves-to-clean-the-classroom/README.md) Minimum Moves to Clean the Classroom · BFS, Bit Manipulation, Array, Matrix
 - [3619](3619-count-islands-with-total-value-divisible-by-k/README.md) Count Islands With Total Value Divisible by K · Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix
 - [3644](3644-maximum-k-to-sort-a-permutation/README.md) Maximum K to Sort a Permutation · Array, Bit Manipulation
@@ -225,7 +227,7 @@
 - [3904](3904-smallest-stable-index-ii/README.md) Smallest Stable Index II · Medium
 - [3942](3942-minimum-operations-to-sort-a-permutation/README.md) Minimum Operations to Sort a Permutation · Medium
 
-### String · 23 题
+### String · 24 题
 
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Medium
 - [0020](0020-valid-parentheses/README.md) Valid Parentheses · Easy
@@ -248,6 +250,7 @@
 - [3331](3331-find-subtree-sizes-after-changes/README.md) Find Subtree Sizes After Changes · Medium
 - [3498](3498-reverse-degree-of-a-string/README.md) Reverse Degree of a String · Easy
 - [3499](3499-maximize-active-section-with-trade-i/README.md) Maximize Active Section with Trade I · Medium
+- [3561](3561-resulting-string-after-adjacent-removals/README.md) Resulting String After Adjacent Removals · Medium
 - [3863](3863-minimum-operations-to-sort-a-string/README.md) Minimum Operations to Sort a String · Medium
 - [3884](3884-first-matching-character-from-both-ends/README.md) First Matching Character From Both Ends · Easy
 
@@ -317,7 +320,7 @@
 - [3727](3727-maximum-alternating-sum-of-squares/README.md) Maximum Alternating Sum of Squares · Medium
 - [3886](3886-sum-of-sortable-integers/README.md) Sum of Sortable Integers · Hard
 
-### Stack · 9 题
+### Stack · 10 题
 
 - [0020](0020-valid-parentheses/README.md) Valid Parentheses · Easy
 - [0856](0856-score-of-parentheses/README.md) Score of Parentheses · Medium
@@ -328,6 +331,7 @@
 - [1541](1541-minimum-insertions-to-balance-a-parentheses-string/README.md) Minimum Insertions to Balance a Parentheses String · Medium
 - [1614](1614-maximum-nesting-depth-of-the-parentheses/README.md) Maximum Nesting Depth of the Parentheses · Easy
 - [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) Maximum Twin Sum of a Linked List · Medium
+- [3561](3561-resulting-string-after-adjacent-removals/README.md) Resulting String After Adjacent Removals · Medium
 
 ### Greedy · 8 题
 
@@ -374,6 +378,13 @@
 - [2089](2089-find-target-indices-after-sorting-array/README.md) Find Target Indices After Sorting Array · Easy
 - [2333](2333-minimum-sum-of-squared-difference/README.md) Minimum Sum of Squared Difference · Medium
 
+### Simulation · 4 题
+
+- [2243](2243-calculate-digit-sum-of-a-string/README.md) Calculate Digit Sum of a String · Easy
+- [3360](3360-stone-removal-game/README.md) Stone Removal Game · Easy
+- [3498](3498-reverse-degree-of-a-string/README.md) Reverse Degree of a String · Easy
+- [3561](3561-resulting-string-after-adjacent-removals/README.md) Resulting String After Adjacent Removals · Medium
+
 ### Sliding Window · 4 题
 
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Medium
@@ -398,12 +409,6 @@
 - [1352](1352-product-of-the-last-k-numbers/README.md) Product of the Last K Numbers · Medium
 - [1524](1524-number-of-sub-arrays-with-odd-sum/README.md) Number of Sub-arrays With Odd Sum · Medium
 - [3903](3903-smallest-stable-index-i/README.md) Smallest Stable Index I · Easy
-
-### Simulation · 3 题
-
-- [2243](2243-calculate-digit-sum-of-a-string/README.md) Calculate Digit Sum of a String · Easy
-- [3360](3360-stone-removal-game/README.md) Stone Removal Game · Easy
-- [3498](3498-reverse-degree-of-a-string/README.md) Reverse Degree of a String · Easy
 
 ### Two Pointers · 3 题
 

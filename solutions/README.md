@@ -10,7 +10,7 @@
 
 **按难度**：[Easy 24](#easy--24-题) · [Medium 44](#medium--44-题) · [Hard 8](#hard--8-题)
 
-**按算法**：[Array 40](#array--40-题) · [String 24](#string--24-题) · [Math 22](#math--22-题) · [Dynamic Programming 11](#dynamic-programming--11-题) · [Hash Table 11](#hash-table--11-题) · [Sorting 10](#sorting--10-题) · [Stack 10](#stack--10-题) · [Greedy 8](#greedy--8-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Binary Search 4](#binary-search--4-题) · [Simulation 4](#simulation--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Prefix Sum 3](#prefix-sum--3-题) · [Two Pointers 3](#two-pointers--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题)
+**按算法**：[Array 40](#array--40-题) · [String 24](#string--24-题) · [Math 22](#math--22-题) · [Dynamic Programming 11](#dynamic-programming--11-题) · [Hash Table 11](#hash-table--11-题) · [Sorting 10](#sorting--10-题) · [Stack 10](#stack--10-题) · [Greedy 8](#greedy--8-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Binary Search 4](#binary-search--4-题) · [Simulation 4](#simulation--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Prefix Sum 3](#prefix-sum--3-题) · [Two Pointers 3](#two-pointers--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph Theory 1](#graph-theory--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题)
 
 > 找某题：浏览器里 `Ctrl+F` 直接搜题号（如 `0835`），或点下表里的题号进入题解。
 
@@ -47,7 +47,7 @@
 | [1621](1621-number-of-sets-of-k-non-overlapping-line-segments/README.md) | Number of Sets of K Non-Overlapping Line Segments | Medium | Math, Dynamic Programming, Combinatorics |
 | [1807](1807-evaluate-the-bracket-pairs-of-a-string/README.md) | Evaluate the Bracket Pairs of a String | Medium | Array, Hash Table, String |
 | [2089](2089-find-target-indices-after-sorting-array/README.md) | Find Target Indices After Sorting Array | Easy | Array, Binary Search, Sorting |
-| [2097](2097-valid-arrangement-of-pairs/README.md) | Valid Arrangement of Pairs | Hard | Graph, Eulerian Path, Depth-First Search |
+| [2097](2097-valid-arrangement-of-pairs/README.md) | Valid Arrangement of Pairs | Hard | Graph Theory, Eulerian Path, Depth-First Search |
 | [2124](2124-check-if-all-as-appears-before-all-bs/README.md) | Check if All A's Appears Before All B's | Easy | String |
 | [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) | Maximum Twin Sum of a Linked List | Medium | Linked List, Two Pointers, Stack |
 | [2243](2243-calculate-digit-sum-of-a-string/README.md) | Calculate Digit Sum of a String | Easy | String, Simulation |
@@ -178,7 +178,7 @@
 - [0115](0115-distinct-subsequences/README.md) Distinct Subsequences · String, Dynamic Programming
 - [0940](0940-distinct-subsequences-ii/README.md) Distinct Subsequences II · String, Dynamic Programming
 - [1606](1606-find-servers-that-handled-most-number-of-requests/README.md) Find Servers That Handled Most Number of Requests · Array, Greedy, Heap (Priority Queue), Ordered Set
-- [2097](2097-valid-arrangement-of-pairs/README.md) Valid Arrangement of Pairs · Graph, Eulerian Path, Depth-First Search
+- [2097](2097-valid-arrangement-of-pairs/README.md) Valid Arrangement of Pairs · Graph Theory, Eulerian Path, Depth-First Search
 - [2267](2267-check-if-there-is-a-valid-parentheses-string-path/README.md) Check if There Is a Valid Parentheses String Path · Array, Dynamic Programming, Matrix
 - [2897](2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md) Apply Operations on Array to Maximize Sum of Squares · Bit Manipulation, Greedy, Array, Hash Table
 - [3041](3041-maximize-consecutive-elements-in-an-array-after-modification/README.md) Maximize Consecutive Elements in an Array After Modification · Array, Dynamic Programming, Sorting
@@ -481,7 +481,7 @@
 
 - [2097](2097-valid-arrangement-of-pairs/README.md) Valid Arrangement of Pairs · Hard
 
-### Graph · 1 题
+### Graph Theory · 1 题
 
 - [2097](2097-valid-arrangement-of-pairs/README.md) Valid Arrangement of Pairs · Hard
 

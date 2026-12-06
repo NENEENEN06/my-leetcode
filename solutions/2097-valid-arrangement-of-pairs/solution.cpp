@@ -1,45 +1,45 @@
 class Solution {
 public:
     vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
-        unordered_map<int, vector<int>> graph;
-        unordered_map<int, int> indegree;
+        unordered_map<int, vector<int>> outgoingEdges;
+        unordered_map<int, int> inDegree;
         for (auto& edge : pairs) {
-            graph[edge[0]].push_back(edge[1]);
-            ++indegree[edge[1]];
+            outgoingEdges[edge[0]].push_back(edge[1]);
+            ++inDegree[edge[1]];
         }
 
-        int start = pairs[0][0];
-        for (auto& [node, adjacency] : graph) {
-            if (int(adjacency.size()) - indegree[node] == 1) {
-                start = node;
+        int startNode = pairs[0][0];
+        for (auto& [node, neighbors] : outgoingEdges) {
+            if (int(neighbors.size()) - inDegree[node] == 1) {
+                startNode = node;
                 break;
             }
         }
 
-        vector<int> stack;
-        stack.reserve(pairs.size() + 1);
-        stack.push_back(start);
+        vector<int> nodeStack;
+        nodeStack.reserve(pairs.size() + 1);
+        nodeStack.push_back(startNode);
 
-        vector<vector<int>> answer;
-        answer.reserve(pairs.size());
+        vector<vector<int>> arrangement;
+        arrangement.reserve(pairs.size());
 
-        while (!stack.empty()) {
-            int current = stack.back();
-            auto& adjacency = graph[current];
+        while (!nodeStack.empty()) {
+            int currentNode = nodeStack.back();
+            auto& neighbors = outgoingEdges[currentNode];
 
-            if (!adjacency.empty()) {
-                int next = adjacency.back();
-                adjacency.pop_back();
-                stack.push_back(next);
+            if (!neighbors.empty()) {
+                int nextNode = neighbors.back();
+                neighbors.pop_back();
+                nodeStack.push_back(nextNode);
             } else {
-                stack.pop_back();
-                if (!stack.empty()) {
-                    answer.push_back({stack.back(), current});
+                nodeStack.pop_back();
+                if (!nodeStack.empty()) {
+                    arrangement.push_back({nodeStack.back(), currentNode});
                 }
             }
         }
 
-        reverse(answer.begin(), answer.end());
-        return answer;
+        reverse(arrangement.begin(), arrangement.end());
+        return arrangement;
     }
 };

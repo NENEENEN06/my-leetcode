@@ -4,13 +4,13 @@
 
 <!-- leetcode-index:start -->
 
-**共 77 道题** · Easy 24 · Medium 45 · Hard 8
+**共 78 道题** · Easy 24 · Medium 46 · Hard 8
 
 ## 快速跳转
 
-**按难度**：[Easy 24](#easy--24-题) · [Medium 45](#medium--45-题) · [Hard 8](#hard--8-题)
+**按难度**：[Easy 24](#easy--24-题) · [Medium 46](#medium--46-题) · [Hard 8](#hard--8-题)
 
-**按算法**：[Array 40](#array--40-题) · [String 25](#string--25-题) · [Math 22](#math--22-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Hash Table 11](#hash-table--11-题) · [Sorting 10](#sorting--10-题) · [Stack 10](#stack--10-题) · [Greedy 9](#greedy--9-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Binary Search 4](#binary-search--4-题) · [Simulation 4](#simulation--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Prefix Sum 3](#prefix-sum--3-题) · [Two Pointers 3](#two-pointers--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题)
+**按算法**：[Array 41](#array--41-题) · [String 25](#string--25-题) · [Math 22](#math--22-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Hash Table 11](#hash-table--11-题) · [Sorting 10](#sorting--10-题) · [Stack 10](#stack--10-题) · [Greedy 9](#greedy--9-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Simulation 4](#simulation--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Two Pointers 3](#two-pointers--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题)
 
 > 找某题：浏览器里 `Ctrl+F` 直接搜题号（如 `0835`），或点下表里的题号进入题解。
 
@@ -52,6 +52,7 @@
 | [2124](2124-check-if-all-as-appears-before-all-bs/README.md) | Check if All A's Appears Before All B's | Easy | String |
 | [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) | Maximum Twin Sum of a Linked List | Medium | Linked List, Two Pointers, Stack |
 | [2243](2243-calculate-digit-sum-of-a-string/README.md) | Calculate Digit Sum of a String | Easy | String, Simulation |
+| [2256](2256-minimum-average-difference/README.md) | Minimum Average Difference | Medium | Array, Prefix Sum |
 | [2265](2265-count-nodes-equal-to-average-of-subtree/README.md) | Count Nodes Equal to Average of Subtree | Medium | Tree, Depth-First Search, Binary Tree |
 | [2267](2267-check-if-there-is-a-valid-parentheses-string-path/README.md) | Check if There Is a Valid Parentheses String Path | Hard | Array, Dynamic Programming, Matrix |
 | [2333](2333-minimum-sum-of-squared-difference/README.md) | Minimum Sum of Squared Difference | Medium | Array, Math, Sorting, Heap (Priority Queue), Binary Search |
@@ -96,7 +97,7 @@
 | [3942](3942-minimum-operations-to-sort-a-permutation/README.md) | Minimum Operations to Sort a Permutation | Medium | Array |
 | [3963](3963-create-grid-with-exactly-one-path/README.md) | Create Grid With Exactly One Path | Easy | Matrix |
 
-共 77 道题。
+共 78 道题。
 
 ## 按难度
 
@@ -127,7 +128,7 @@
 - [3903](3903-smallest-stable-index-i/README.md) Smallest Stable Index I · Array, Prefix Sum
 - [3963](3963-create-grid-with-exactly-one-path/README.md) Create Grid With Exactly One Path · Matrix
 
-### Medium · 45 题
+### Medium · 46 题
 
 - [0002](0002-add-two-numbers/README.md) Add Two Numbers · Linked List, Math, Recursion
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Hash Table, String, Sliding Window
@@ -150,6 +151,7 @@
 - [1807](1807-evaluate-the-bracket-pairs-of-a-string/README.md) Evaluate the Bracket Pairs of a String · Array, Hash Table, String
 - [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) Minimum Number of Food Buckets to Feed the Hamsters · String, Greedy, Dynamic Programming
 - [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) Maximum Twin Sum of a Linked List · Linked List, Two Pointers, Stack
+- [2256](2256-minimum-average-difference/README.md) Minimum Average Difference · Array, Prefix Sum
 - [2265](2265-count-nodes-equal-to-average-of-subtree/README.md) Count Nodes Equal to Average of Subtree · Tree, Depth-First Search, Binary Tree
 - [2333](2333-minimum-sum-of-squared-difference/README.md) Minimum Sum of Squared Difference · Array, Math, Sorting, Heap (Priority Queue), Binary Search
 - [2567](2567-minimum-score-by-changing-two-elements/README.md) Minimum Score by Changing Two Elements · Array, Greedy, Sorting
@@ -188,7 +190,7 @@
 
 ## 按算法
 
-### Array · 40 题
+### Array · 41 题
 
 - [0001](1-two-sum/README.md) Two Sum · Easy
 - [0453](0453-minimum-moves-to-equal-array-elements/README.md) Minimum Moves to Equal Array Elements · Medium
@@ -203,6 +205,7 @@
 - [1606](1606-find-servers-that-handled-most-number-of-requests/README.md) Find Servers That Handled Most Number of Requests · Hard
 - [1807](1807-evaluate-the-bracket-pairs-of-a-string/README.md) Evaluate the Bracket Pairs of a String · Medium
 - [2089](2089-find-target-indices-after-sorting-array/README.md) Find Target Indices After Sorting Array · Easy
+- [2256](2256-minimum-average-difference/README.md) Minimum Average Difference · Medium
 - [2267](2267-check-if-there-is-a-valid-parentheses-string-path/README.md) Check if There Is a Valid Parentheses String Path · Hard
 - [2333](2333-minimum-sum-of-squared-difference/README.md) Minimum Sum of Squared Difference · Medium
 - [2567](2567-minimum-score-by-changing-two-elements/README.md) Minimum Score by Changing Two Elements · Medium
@@ -386,6 +389,13 @@
 - [2089](2089-find-target-indices-after-sorting-array/README.md) Find Target Indices After Sorting Array · Easy
 - [2333](2333-minimum-sum-of-squared-difference/README.md) Minimum Sum of Squared Difference · Medium
 
+### Prefix Sum · 4 题
+
+- [1352](1352-product-of-the-last-k-numbers/README.md) Product of the Last K Numbers · Medium
+- [1524](1524-number-of-sub-arrays-with-odd-sum/README.md) Number of Sub-arrays With Odd Sum · Medium
+- [2256](2256-minimum-average-difference/README.md) Minimum Average Difference · Medium
+- [3903](3903-smallest-stable-index-i/README.md) Smallest Stable Index I · Easy
+
 ### Simulation · 4 题
 
 - [2243](2243-calculate-digit-sum-of-a-string/README.md) Calculate Digit Sum of a String · Easy
@@ -411,12 +421,6 @@
 - [1254](1254-number-of-closed-islands/README.md) Number of Closed Islands · Medium
 - [1267](1267-count-servers-that-communicate/README.md) Count Servers that Communicate · Medium
 - [3619](3619-count-islands-with-total-value-divisible-by-k/README.md) Count Islands With Total Value Divisible by K · Medium
-
-### Prefix Sum · 3 题
-
-- [1352](1352-product-of-the-last-k-numbers/README.md) Product of the Last K Numbers · Medium
-- [1524](1524-number-of-sub-arrays-with-odd-sum/README.md) Number of Sub-arrays With Odd Sum · Medium
-- [3903](3903-smallest-stable-index-i/README.md) Smallest Stable Index I · Easy
 
 ### Two Pointers · 3 题
 

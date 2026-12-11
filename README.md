@@ -12,9 +12,9 @@
 
 ## 题目概览
 
-共 **80** 道题 · Easy 24 · Medium 47 · Hard 9
+共 **81** 道题 · Easy 24 · Medium 48 · Hard 9
 
-**算法分布**：Array 43 · String 26 · Math 22 · Hash Table 13 · Dynamic Programming 12 · Sorting 10 · Stack 10 · Greedy 9 · Matrix 8 · Depth-First Search 6 · Enumeration 5 · Simulation 5 等 39 个标签（全量见完整索引）
+**算法分布**：Array 43 · String 27 · Math 22 · Hash Table 13 · Dynamic Programming 12 · Sorting 10 · Stack 10 · Greedy 9 · Matrix 8 · Depth-First Search 6 · Enumeration 5 · Simulation 5 等 39 个标签（全量见完整索引）
 
 - 📖 **[完整索引](solutions/README.md)**：按题号 / 按难度 / 按算法三个视图，页首可锚点跳转
 - 🔍 **[筛选页](index.html)**：搜题号与标题，按难度、算法筛选（本地双击打开）

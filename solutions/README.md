@@ -4,13 +4,13 @@
 
 <!-- leetcode-index:start -->
 
-**共 81 道题** · Easy 24 · Medium 48 · Hard 9
+**共 82 道题** · Easy 24 · Medium 49 · Hard 9
 
 ## 快速跳转
 
-**按难度**：[Easy 24](#easy--24-题) · [Medium 48](#medium--48-题) · [Hard 9](#hard--9-题)
+**按难度**：[Easy 24](#easy--24-题) · [Medium 49](#medium--49-题) · [Hard 9](#hard--9-题)
 
-**按算法**：[Array 43](#array--43-题) · [String 27](#string--27-题) · [Math 22](#math--22-题) · [Hash Table 13](#hash-table--13-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Sorting 10](#sorting--10-题) · [Stack 10](#stack--10-题) · [Greedy 9](#greedy--9-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
+**按算法**：[Array 44](#array--44-题) · [String 27](#string--27-题) · [Math 23](#math--23-题) · [Hash Table 13](#hash-table--13-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Sorting 11](#sorting--11-题) · [Greedy 10](#greedy--10-题) · [Stack 10](#stack--10-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
 
 > 找某题：浏览器里 `Ctrl+F` 直接搜题号（如 `0835`），或点下表里的题号进入题解。
 
@@ -85,6 +85,7 @@
 | [3693](3693-climbing-stairs-ii/README.md) | Climbing Stairs II | Medium | Dynamic Programming |
 | [3723](3723-maximize-sum-of-squares-of-digits/README.md) | Maximize Sum of Squares of Digits | Medium | Math, Greedy |
 | [3727](3727-maximum-alternating-sum-of-squares/README.md) | Maximum Alternating Sum of Squares | Medium | Array, Greedy, Sorting |
+| [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) | Maximum Product of Three Elements After One Replacement | Medium | Greedy, Array, Math, Sorting |
 | [3736](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Minimum Moves to Equal Array Elements III | Easy | Array, Math |
 | [3789](3789-minimum-cost-to-acquire-required-items/README.md) | Minimum Cost to Acquire Required Items | Medium | Greedy, Math |
 | [3863](3863-minimum-operations-to-sort-a-string/README.md) | Minimum Operations to Sort a String | Medium | String |
@@ -100,7 +101,7 @@
 | [3963](3963-create-grid-with-exactly-one-path/README.md) | Create Grid With Exactly One Path | Easy | Matrix |
 | [3983](3983-subsequence-after-one-replacement/README.md) | Subsequence After One Replacement | Medium | Two Pointers, String |
 
-共 81 道题。
+共 82 道题。
 
 ## 按难度
 
@@ -131,7 +132,7 @@
 - [3903](3903-smallest-stable-index-i/README.md) Smallest Stable Index I · Array, Prefix Sum
 - [3963](3963-create-grid-with-exactly-one-path/README.md) Create Grid With Exactly One Path · Matrix
 
-### Medium · 48 题
+### Medium · 49 题
 
 - [0002](0002-add-two-numbers/README.md) Add Two Numbers · Linked List, Math, Recursion
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Hash Table, String, Sliding Window
@@ -174,6 +175,7 @@
 - [3693](3693-climbing-stairs-ii/README.md) Climbing Stairs II · Dynamic Programming
 - [3723](3723-maximize-sum-of-squares-of-digits/README.md) Maximize Sum of Squares of Digits · Math, Greedy
 - [3727](3727-maximum-alternating-sum-of-squares/README.md) Maximum Alternating Sum of Squares · Array, Greedy, Sorting
+- [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) Maximum Product of Three Elements After One Replacement · Greedy, Array, Math, Sorting
 - [3789](3789-minimum-cost-to-acquire-required-items/README.md) Minimum Cost to Acquire Required Items · Greedy, Math
 - [3863](3863-minimum-operations-to-sort-a-string/README.md) Minimum Operations to Sort a String · String
 - [3871](3871-count-commas-in-range-ii/README.md) Count Commas in Range II · Math
@@ -196,7 +198,7 @@
 
 ## 按算法
 
-### Array · 43 题
+### Array · 44 题
 
 - [0001](1-two-sum/README.md) Two Sum · Easy
 - [0453](0453-minimum-moves-to-equal-array-elements/README.md) Minimum Moves to Equal Array Elements · Medium
@@ -234,6 +236,7 @@
 - [3644](3644-maximum-k-to-sort-a-permutation/README.md) Maximum K to Sort a Permutation · Medium
 - [3665](3665-twisted-mirror-path-count/README.md) Twisted Mirror Path Count · Medium
 - [3727](3727-maximum-alternating-sum-of-squares/README.md) Maximum Alternating Sum of Squares · Medium
+- [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) Maximum Product of Three Elements After One Replacement · Medium
 - [3736](3736-minimum-moves-to-equal-array-elements-iii/README.md) Minimum Moves to Equal Array Elements III · Easy
 - [3875](3875-construct-uniform-parity-array-i/README.md) Construct Uniform Parity Array I · Easy
 - [3876](3876-construct-uniform-parity-array-ii/README.md) Construct Uniform Parity Array II · Medium
@@ -272,7 +275,7 @@
 - [3884](3884-first-matching-character-from-both-ends/README.md) First Matching Character From Both Ends · Easy
 - [3983](3983-subsequence-after-one-replacement/README.md) Subsequence After One Replacement · Medium
 
-### Math · 22 题
+### Math · 23 题
 
 - [0002](0002-add-two-numbers/README.md) Add Two Numbers · Medium
 - [0453](0453-minimum-moves-to-equal-array-elements/README.md) Minimum Moves to Equal Array Elements · Medium
@@ -289,6 +292,7 @@
 - [3524](3524-find-x-value-of-array-i/README.md) Find X Value of Array I · Medium
 - [3550](3550-smallest-index-with-digit-sum-equal-to-index/README.md) Smallest Index With Digit Sum Equal to Index · Easy
 - [3723](3723-maximize-sum-of-squares-of-digits/README.md) Maximize Sum of Squares of Digits · Medium
+- [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) Maximum Product of Three Elements After One Replacement · Medium
 - [3736](3736-minimum-moves-to-equal-array-elements-iii/README.md) Minimum Moves to Equal Array Elements III · Easy
 - [3789](3789-minimum-cost-to-acquire-required-items/README.md) Minimum Cost to Acquire Required Items · Medium
 - [3870](3870-count-commas-in-range/README.md) Count Commas in Range · Easy
@@ -328,7 +332,7 @@
 - [3665](3665-twisted-mirror-path-count/README.md) Twisted Mirror Path Count · Medium
 - [3693](3693-climbing-stairs-ii/README.md) Climbing Stairs II · Medium
 
-### Sorting · 10 题
+### Sorting · 11 题
 
 - [0462](0462-minimum-moves-to-equal-array-elements/README.md) Minimum Moves to Equal Array Elements II · Medium
 - [1385](1385-find-the-distance-value-between-two-arrays/README.md) Find the Distance Value Between Two Arrays · Easy
@@ -339,7 +343,21 @@
 - [3041](3041-maximize-consecutive-elements-in-an-array-after-modification/README.md) Maximize Consecutive Elements in an Array After Modification · Hard
 - [3551](3551-minimum-swaps-to-sort-by-digit-sum/README.md) Minimum Swaps to Sort by Digit Sum · Medium
 - [3727](3727-maximum-alternating-sum-of-squares/README.md) Maximum Alternating Sum of Squares · Medium
+- [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) Maximum Product of Three Elements After One Replacement · Medium
 - [3886](3886-sum-of-sortable-integers/README.md) Sum of Sortable Integers · Hard
+
+### Greedy · 10 题
+
+- [0921](0921-minimum-add-to-make-parentheses-valid/README.md) Minimum Add to Make Parentheses Valid · Medium
+- [1541](1541-minimum-insertions-to-balance-a-parentheses-string/README.md) Minimum Insertions to Balance a Parentheses String · Medium
+- [1606](1606-find-servers-that-handled-most-number-of-requests/README.md) Find Servers That Handled Most Number of Requests · Hard
+- [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) Minimum Number of Food Buckets to Feed the Hamsters · Medium
+- [2567](2567-minimum-score-by-changing-two-elements/README.md) Minimum Score by Changing Two Elements · Medium
+- [2897](2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md) Apply Operations on Array to Maximize Sum of Squares · Hard
+- [3723](3723-maximize-sum-of-squares-of-digits/README.md) Maximize Sum of Squares of Digits · Medium
+- [3727](3727-maximum-alternating-sum-of-squares/README.md) Maximum Alternating Sum of Squares · Medium
+- [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) Maximum Product of Three Elements After One Replacement · Medium
+- [3789](3789-minimum-cost-to-acquire-required-items/README.md) Minimum Cost to Acquire Required Items · Medium
 
 ### Stack · 10 题
 
@@ -353,18 +371,6 @@
 - [1614](1614-maximum-nesting-depth-of-the-parentheses/README.md) Maximum Nesting Depth of the Parentheses · Easy
 - [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) Maximum Twin Sum of a Linked List · Medium
 - [3561](3561-resulting-string-after-adjacent-removals/README.md) Resulting String After Adjacent Removals · Medium
-
-### Greedy · 9 题
-
-- [0921](0921-minimum-add-to-make-parentheses-valid/README.md) Minimum Add to Make Parentheses Valid · Medium
-- [1541](1541-minimum-insertions-to-balance-a-parentheses-string/README.md) Minimum Insertions to Balance a Parentheses String · Medium
-- [1606](1606-find-servers-that-handled-most-number-of-requests/README.md) Find Servers That Handled Most Number of Requests · Hard
-- [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) Minimum Number of Food Buckets to Feed the Hamsters · Medium
-- [2567](2567-minimum-score-by-changing-two-elements/README.md) Minimum Score by Changing Two Elements · Medium
-- [2897](2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md) Apply Operations on Array to Maximize Sum of Squares · Hard
-- [3723](3723-maximize-sum-of-squares-of-digits/README.md) Maximize Sum of Squares of Digits · Medium
-- [3727](3727-maximum-alternating-sum-of-squares/README.md) Maximum Alternating Sum of Squares · Medium
-- [3789](3789-minimum-cost-to-acquire-required-items/README.md) Minimum Cost to Acquire Required Items · Medium
 
 ### Matrix · 8 题
 

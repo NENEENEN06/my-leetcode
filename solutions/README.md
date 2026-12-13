@@ -4,13 +4,13 @@
 
 <!-- leetcode-index:start -->
 
-**共 82 道题** · Easy 24 · Medium 49 · Hard 9
+**共 83 道题** · Easy 25 · Medium 49 · Hard 9
 
 ## 快速跳转
 
-**按难度**：[Easy 24](#easy--24-题) · [Medium 49](#medium--49-题) · [Hard 9](#hard--9-题)
+**按难度**：[Easy 25](#easy--25-题) · [Medium 49](#medium--49-题) · [Hard 9](#hard--9-题)
 
-**按算法**：[Array 44](#array--44-题) · [String 27](#string--27-题) · [Math 23](#math--23-题) · [Hash Table 13](#hash-table--13-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Sorting 11](#sorting--11-题) · [Greedy 10](#greedy--10-题) · [Stack 10](#stack--10-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
+**按算法**：[Array 44](#array--44-题) · [String 28](#string--28-题) · [Math 23](#math--23-题) · [Hash Table 13](#hash-table--13-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Sorting 11](#sorting--11-题) · [Greedy 10](#greedy--10-题) · [Stack 10](#stack--10-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
 
 > 找某题：浏览器里 `Ctrl+F` 直接搜题号（如 `0835`），或点下表里的题号进入题解。
 
@@ -46,6 +46,7 @@
 | [1614](1614-maximum-nesting-depth-of-the-parentheses/README.md) | Maximum Nesting Depth of the Parentheses | Easy | String, Stack |
 | [1621](1621-number-of-sets-of-k-non-overlapping-line-segments/README.md) | Number of Sets of K Non-Overlapping Line Segments | Medium | Math, Dynamic Programming, Combinatorics |
 | [1807](1807-evaluate-the-bracket-pairs-of-a-string/README.md) | Evaluate the Bracket Pairs of a String | Medium | Array, Hash Table, String |
+| [1844](1844-replace-all-digits-with-characters/README.md) | Replace All Digits with Characters | Easy | String |
 | [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | Minimum Number of Food Buckets to Feed the Hamsters | Medium | String, Greedy, Dynamic Programming |
 | [2089](2089-find-target-indices-after-sorting-array/README.md) | Find Target Indices After Sorting Array | Easy | Array, Binary Search, Sorting |
 | [2097](2097-valid-arrangement-of-pairs/README.md) | Valid Arrangement of Pairs | Hard | Graph, Eulerian Path, Depth-First Search |
@@ -101,11 +102,11 @@
 | [3963](3963-create-grid-with-exactly-one-path/README.md) | Create Grid With Exactly One Path | Easy | Matrix |
 | [3983](3983-subsequence-after-one-replacement/README.md) | Subsequence After One Replacement | Medium | Two Pointers, String |
 
-共 82 道题。
+共 83 道题。
 
 ## 按难度
 
-### Easy · 24 题
+### Easy · 25 题
 
 - [0001](1-two-sum/README.md) Two Sum · Array, Hash Table
 - [0020](0020-valid-parentheses/README.md) Valid Parentheses · String, Stack
@@ -113,6 +114,7 @@
 - [1021](1021-remove-outermost-parentheses/README.md) Remove Outermost Parentheses · String, Stack
 - [1385](1385-find-the-distance-value-between-two-arrays/README.md) Find the Distance Value Between Two Arrays · Array, Two Pointers, Binary Search, Sorting
 - [1614](1614-maximum-nesting-depth-of-the-parentheses/README.md) Maximum Nesting Depth of the Parentheses · String, Stack
+- [1844](1844-replace-all-digits-with-characters/README.md) Replace All Digits with Characters · String
 - [2089](2089-find-target-indices-after-sorting-array/README.md) Find Target Indices After Sorting Array · Array, Binary Search, Sorting
 - [2124](2124-check-if-all-as-appears-before-all-bs/README.md) Check if All A's Appears Before All B's · String
 - [2243](2243-calculate-digit-sum-of-a-string/README.md) Calculate Digit Sum of a String · String, Simulation
@@ -245,7 +247,7 @@
 - [3904](3904-smallest-stable-index-ii/README.md) Smallest Stable Index II · Medium
 - [3942](3942-minimum-operations-to-sort-a-permutation/README.md) Minimum Operations to Sort a Permutation · Medium
 
-### String · 27 题
+### String · 28 题
 
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Medium
 - [0020](0020-valid-parentheses/README.md) Valid Parentheses · Easy
@@ -260,6 +262,7 @@
 - [1541](1541-minimum-insertions-to-balance-a-parentheses-string/README.md) Minimum Insertions to Balance a Parentheses String · Medium
 - [1614](1614-maximum-nesting-depth-of-the-parentheses/README.md) Maximum Nesting Depth of the Parentheses · Easy
 - [1807](1807-evaluate-the-bracket-pairs-of-a-string/README.md) Evaluate the Bracket Pairs of a String · Medium
+- [1844](1844-replace-all-digits-with-characters/README.md) Replace All Digits with Characters · Easy
 - [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) Minimum Number of Food Buckets to Feed the Hamsters · Medium
 - [2124](2124-check-if-all-as-appears-before-all-bs/README.md) Check if All A's Appears Before All B's · Easy
 - [2243](2243-calculate-digit-sum-of-a-string/README.md) Calculate Digit Sum of a String · Easy

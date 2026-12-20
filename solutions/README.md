@@ -4,13 +4,13 @@
 
 <!-- leetcode-index:start -->
 
-**共 83 道题** · Easy 25 · Medium 49 · Hard 9
+**共 84 道题** · Easy 25 · Medium 50 · Hard 9
 
 ## 快速跳转
 
-**按难度**：[Easy 25](#easy--25-题) · [Medium 49](#medium--49-题) · [Hard 9](#hard--9-题)
+**按难度**：[Easy 25](#easy--25-题) · [Medium 50](#medium--50-题) · [Hard 9](#hard--9-题)
 
-**按算法**：[Array 44](#array--44-题) · [String 28](#string--28-题) · [Math 23](#math--23-题) · [Hash Table 13](#hash-table--13-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Sorting 11](#sorting--11-题) · [Greedy 10](#greedy--10-题) · [Stack 10](#stack--10-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
+**按算法**：[Array 45](#array--45-题) · [String 28](#string--28-题) · [Math 23](#math--23-题) · [Hash Table 13](#hash-table--13-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Sorting 11](#sorting--11-题) · [Stack 11](#stack--11-题) · [Greedy 10](#greedy--10-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Monotonic Stack 1](#monotonic-stack--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
 
 > 找某题：浏览器里 `Ctrl+F` 直接搜题号（如 `0835`），或点下表里的题号进入题解。
 
@@ -50,6 +50,7 @@
 | [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | Minimum Number of Food Buckets to Feed the Hamsters | Medium | String, Greedy, Dynamic Programming |
 | [2089](2089-find-target-indices-after-sorting-array/README.md) | Find Target Indices After Sorting Array | Easy | Array, Binary Search, Sorting |
 | [2097](2097-valid-arrangement-of-pairs/README.md) | Valid Arrangement of Pairs | Hard | Graph, Eulerian Path, Depth-First Search |
+| [2104](2104-sum-of-subarray-ranges/README.md) | Sum of Subarray Ranges | Medium | Stack, Array, Monotonic Stack |
 | [2124](2124-check-if-all-as-appears-before-all-bs/README.md) | Check if All A's Appears Before All B's | Easy | String |
 | [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) | Maximum Twin Sum of a Linked List | Medium | Linked List, Two Pointers, Stack |
 | [2243](2243-calculate-digit-sum-of-a-string/README.md) | Calculate Digit Sum of a String | Easy | String, Simulation |
@@ -102,7 +103,7 @@
 | [3963](3963-create-grid-with-exactly-one-path/README.md) | Create Grid With Exactly One Path | Easy | Matrix |
 | [3983](3983-subsequence-after-one-replacement/README.md) | Subsequence After One Replacement | Medium | Two Pointers, String |
 
-共 83 道题。
+共 84 道题。
 
 ## 按难度
 
@@ -134,7 +135,7 @@
 - [3903](3903-smallest-stable-index-i/README.md) Smallest Stable Index I · Array, Prefix Sum
 - [3963](3963-create-grid-with-exactly-one-path/README.md) Create Grid With Exactly One Path · Matrix
 
-### Medium · 49 题
+### Medium · 50 题
 
 - [0002](0002-add-two-numbers/README.md) Add Two Numbers · Linked List, Math, Recursion
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Hash Table, String, Sliding Window
@@ -156,6 +157,7 @@
 - [1621](1621-number-of-sets-of-k-non-overlapping-line-segments/README.md) Number of Sets of K Non-Overlapping Line Segments · Math, Dynamic Programming, Combinatorics
 - [1807](1807-evaluate-the-bracket-pairs-of-a-string/README.md) Evaluate the Bracket Pairs of a String · Array, Hash Table, String
 - [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) Minimum Number of Food Buckets to Feed the Hamsters · String, Greedy, Dynamic Programming
+- [2104](2104-sum-of-subarray-ranges/README.md) Sum of Subarray Ranges · Stack, Array, Monotonic Stack
 - [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) Maximum Twin Sum of a Linked List · Linked List, Two Pointers, Stack
 - [2256](2256-minimum-average-difference/README.md) Minimum Average Difference · Array, Prefix Sum
 - [2265](2265-count-nodes-equal-to-average-of-subtree/README.md) Count Nodes Equal to Average of Subtree · Tree, Depth-First Search, Binary Tree
@@ -200,7 +202,7 @@
 
 ## 按算法
 
-### Array · 44 题
+### Array · 45 题
 
 - [0001](1-two-sum/README.md) Two Sum · Easy
 - [0453](0453-minimum-moves-to-equal-array-elements/README.md) Minimum Moves to Equal Array Elements · Medium
@@ -215,6 +217,7 @@
 - [1606](1606-find-servers-that-handled-most-number-of-requests/README.md) Find Servers That Handled Most Number of Requests · Hard
 - [1807](1807-evaluate-the-bracket-pairs-of-a-string/README.md) Evaluate the Bracket Pairs of a String · Medium
 - [2089](2089-find-target-indices-after-sorting-array/README.md) Find Target Indices After Sorting Array · Easy
+- [2104](2104-sum-of-subarray-ranges/README.md) Sum of Subarray Ranges · Medium
 - [2256](2256-minimum-average-difference/README.md) Minimum Average Difference · Medium
 - [2267](2267-check-if-there-is-a-valid-parentheses-string-path/README.md) Check if There Is a Valid Parentheses String Path · Hard
 - [2295](2295-replace-elements-in-an-array/README.md) Replace Elements in an Array · Medium
@@ -349,6 +352,20 @@
 - [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) Maximum Product of Three Elements After One Replacement · Medium
 - [3886](3886-sum-of-sortable-integers/README.md) Sum of Sortable Integers · Hard
 
+### Stack · 11 题
+
+- [0020](0020-valid-parentheses/README.md) Valid Parentheses · Easy
+- [0856](0856-score-of-parentheses/README.md) Score of Parentheses · Medium
+- [0921](0921-minimum-add-to-make-parentheses-valid/README.md) Minimum Add to Make Parentheses Valid · Medium
+- [1021](1021-remove-outermost-parentheses/README.md) Remove Outermost Parentheses · Easy
+- [1111](1111-maximum-nesting-depth-of-two-valid-parentheses-strings/README.md) Maximum Nesting Depth of Two Valid Parentheses Strings · Medium
+- [1190](1190-reverse-substrings-between-each-pair-of-parentheses/README.md) Reverse Substrings Between Each Pair of Parentheses · Medium
+- [1541](1541-minimum-insertions-to-balance-a-parentheses-string/README.md) Minimum Insertions to Balance a Parentheses String · Medium
+- [1614](1614-maximum-nesting-depth-of-the-parentheses/README.md) Maximum Nesting Depth of the Parentheses · Easy
+- [2104](2104-sum-of-subarray-ranges/README.md) Sum of Subarray Ranges · Medium
+- [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) Maximum Twin Sum of a Linked List · Medium
+- [3561](3561-resulting-string-after-adjacent-removals/README.md) Resulting String After Adjacent Removals · Medium
+
 ### Greedy · 10 题
 
 - [0921](0921-minimum-add-to-make-parentheses-valid/README.md) Minimum Add to Make Parentheses Valid · Medium
@@ -361,19 +378,6 @@
 - [3727](3727-maximum-alternating-sum-of-squares/README.md) Maximum Alternating Sum of Squares · Medium
 - [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) Maximum Product of Three Elements After One Replacement · Medium
 - [3789](3789-minimum-cost-to-acquire-required-items/README.md) Minimum Cost to Acquire Required Items · Medium
-
-### Stack · 10 题
-
-- [0020](0020-valid-parentheses/README.md) Valid Parentheses · Easy
-- [0856](0856-score-of-parentheses/README.md) Score of Parentheses · Medium
-- [0921](0921-minimum-add-to-make-parentheses-valid/README.md) Minimum Add to Make Parentheses Valid · Medium
-- [1021](1021-remove-outermost-parentheses/README.md) Remove Outermost Parentheses · Easy
-- [1111](1111-maximum-nesting-depth-of-two-valid-parentheses-strings/README.md) Maximum Nesting Depth of Two Valid Parentheses Strings · Medium
-- [1190](1190-reverse-substrings-between-each-pair-of-parentheses/README.md) Reverse Substrings Between Each Pair of Parentheses · Medium
-- [1541](1541-minimum-insertions-to-balance-a-parentheses-string/README.md) Minimum Insertions to Balance a Parentheses String · Medium
-- [1614](1614-maximum-nesting-depth-of-the-parentheses/README.md) Maximum Nesting Depth of the Parentheses · Easy
-- [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) Maximum Twin Sum of a Linked List · Medium
-- [3561](3561-resulting-string-after-adjacent-removals/README.md) Resulting String After Adjacent Removals · Medium
 
 ### Matrix · 8 题
 
@@ -516,6 +520,10 @@
 ### Graph · 1 题
 
 - [2097](2097-valid-arrangement-of-pairs/README.md) Valid Arrangement of Pairs · Hard
+
+### Monotonic Stack · 1 题
+
+- [2104](2104-sum-of-subarray-ranges/README.md) Sum of Subarray Ranges · Medium
 
 ### Number Theory · 1 题
 

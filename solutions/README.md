@@ -4,13 +4,13 @@
 
 <!-- leetcode-index:start -->
 
-**共 84 道题** · Easy 25 · Medium 50 · Hard 9
+**共 85 道题** · Easy 26 · Medium 50 · Hard 9
 
 ## 快速跳转
 
-**按难度**：[Easy 25](#easy--25-题) · [Medium 50](#medium--50-题) · [Hard 9](#hard--9-题)
+**按难度**：[Easy 26](#easy--26-题) · [Medium 50](#medium--50-题) · [Hard 9](#hard--9-题)
 
-**按算法**：[Array 45](#array--45-题) · [String 28](#string--28-题) · [Math 23](#math--23-题) · [Hash Table 13](#hash-table--13-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Sorting 11](#sorting--11-题) · [Stack 11](#stack--11-题) · [Greedy 10](#greedy--10-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Counting 1](#counting--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Monotonic Stack 1](#monotonic-stack--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
+**按算法**：[Array 45](#array--45-题) · [String 29](#string--29-题) · [Math 23](#math--23-题) · [Hash Table 14](#hash-table--14-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Sorting 12](#sorting--12-题) · [Greedy 11](#greedy--11-题) · [Stack 11](#stack--11-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Counting 2](#counting--2-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Monotonic Stack 1](#monotonic-stack--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
 
 > 找某题：浏览器里 `Ctrl+F` 直接搜题号（如 `0835`），或点下表里的题号进入题解。
 
@@ -77,6 +77,7 @@
 | [3498](3498-reverse-degree-of-a-string/README.md) | Reverse Degree of a String | Easy | String, Simulation |
 | [3499](3499-maximize-active-section-with-trade-i/README.md) | Maximize Active Section with Trade I | Medium | String, Enumeration |
 | [3524](3524-find-x-value-of-array-i/README.md) | Find X Value of Array I | Medium | Array, Dynamic Programming, Math |
+| [3545](3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Minimum Deletions for At Most K Distinct Characters | Easy | Greedy, Hash Table, String, Counting, Sorting |
 | [3550](3550-smallest-index-with-digit-sum-equal-to-index/README.md) | Smallest Index With Digit Sum Equal to Index | Easy | Array, Math |
 | [3551](3551-minimum-swaps-to-sort-by-digit-sum/README.md) | Minimum Swaps to Sort by Digit Sum | Medium | Array, Hash Table, Sorting |
 | [3561](3561-resulting-string-after-adjacent-removals/README.md) | Resulting String After Adjacent Removals | Medium | String, Stack, Simulation |
@@ -103,11 +104,11 @@
 | [3963](3963-create-grid-with-exactly-one-path/README.md) | Create Grid With Exactly One Path | Easy | Matrix |
 | [3983](3983-subsequence-after-one-replacement/README.md) | Subsequence After One Replacement | Medium | Two Pointers, String |
 
-共 84 道题。
+共 85 道题。
 
 ## 按难度
 
-### Easy · 25 题
+### Easy · 26 题
 
 - [0001](1-two-sum/README.md) Two Sum · Array, Hash Table
 - [0020](0020-valid-parentheses/README.md) Valid Parentheses · String, Stack
@@ -127,6 +128,7 @@
 - [3411](3411-maximum-subarray-with-equal-products/README.md) Maximum Subarray With Equal Products · Array, Math, Sliding Window, Enumeration, Number Theory
 - [3483](3483-unique-3-digit-even-numbers/README.md) Unique 3-Digit Even Numbers · Enumeration, Array, Hash Table
 - [3498](3498-reverse-degree-of-a-string/README.md) Reverse Degree of a String · String, Simulation
+- [3545](3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) Minimum Deletions for At Most K Distinct Characters · Greedy, Hash Table, String, Counting, Sorting
 - [3550](3550-smallest-index-with-digit-sum-equal-to-index/README.md) Smallest Index With Digit Sum Equal to Index · Array, Math
 - [3736](3736-minimum-moves-to-equal-array-elements-iii/README.md) Minimum Moves to Equal Array Elements III · Array, Math
 - [3870](3870-count-commas-in-range/README.md) Count Commas in Range · Math
@@ -250,7 +252,7 @@
 - [3904](3904-smallest-stable-index-ii/README.md) Smallest Stable Index II · Medium
 - [3942](3942-minimum-operations-to-sort-a-permutation/README.md) Minimum Operations to Sort a Permutation · Medium
 
-### String · 28 题
+### String · 29 题
 
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Medium
 - [0020](0020-valid-parentheses/README.md) Valid Parentheses · Easy
@@ -276,6 +278,7 @@
 - [3331](3331-find-subtree-sizes-after-changes/README.md) Find Subtree Sizes After Changes · Medium
 - [3498](3498-reverse-degree-of-a-string/README.md) Reverse Degree of a String · Easy
 - [3499](3499-maximize-active-section-with-trade-i/README.md) Maximize Active Section with Trade I · Medium
+- [3545](3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) Minimum Deletions for At Most K Distinct Characters · Easy
 - [3561](3561-resulting-string-after-adjacent-removals/README.md) Resulting String After Adjacent Removals · Medium
 - [3863](3863-minimum-operations-to-sort-a-string/README.md) Minimum Operations to Sort a String · Medium
 - [3884](3884-first-matching-character-from-both-ends/README.md) First Matching Character From Both Ends · Easy
@@ -307,7 +310,7 @@
 - [3876](3876-construct-uniform-parity-array-ii/README.md) Construct Uniform Parity Array II · Medium
 - [3886](3886-sum-of-sortable-integers/README.md) Sum of Sortable Integers · Hard
 
-### Hash Table · 13 题
+### Hash Table · 14 题
 
 - [0001](1-two-sum/README.md) Two Sum · Easy
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Medium
@@ -321,6 +324,7 @@
 - [3121](3121-count-the-number-of-special-characters-ii/README.md) Count the Number of Special Characters II · Medium
 - [3331](3331-find-subtree-sizes-after-changes/README.md) Find Subtree Sizes After Changes · Medium
 - [3483](3483-unique-3-digit-even-numbers/README.md) Unique 3-Digit Even Numbers · Easy
+- [3545](3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) Minimum Deletions for At Most K Distinct Characters · Easy
 - [3551](3551-minimum-swaps-to-sort-by-digit-sum/README.md) Minimum Swaps to Sort by Digit Sum · Medium
 
 ### Dynamic Programming · 12 题
@@ -338,7 +342,7 @@
 - [3665](3665-twisted-mirror-path-count/README.md) Twisted Mirror Path Count · Medium
 - [3693](3693-climbing-stairs-ii/README.md) Climbing Stairs II · Medium
 
-### Sorting · 11 题
+### Sorting · 12 题
 
 - [0462](0462-minimum-moves-to-equal-array-elements/README.md) Minimum Moves to Equal Array Elements II · Medium
 - [1385](1385-find-the-distance-value-between-two-arrays/README.md) Find the Distance Value Between Two Arrays · Easy
@@ -347,10 +351,25 @@
 - [2567](2567-minimum-score-by-changing-two-elements/README.md) Minimum Score by Changing Two Elements · Medium
 - [2747](2747-count-zero-request-servers/README.md) Count Zero Request Servers · Medium
 - [3041](3041-maximize-consecutive-elements-in-an-array-after-modification/README.md) Maximize Consecutive Elements in an Array After Modification · Hard
+- [3545](3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) Minimum Deletions for At Most K Distinct Characters · Easy
 - [3551](3551-minimum-swaps-to-sort-by-digit-sum/README.md) Minimum Swaps to Sort by Digit Sum · Medium
 - [3727](3727-maximum-alternating-sum-of-squares/README.md) Maximum Alternating Sum of Squares · Medium
 - [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) Maximum Product of Three Elements After One Replacement · Medium
 - [3886](3886-sum-of-sortable-integers/README.md) Sum of Sortable Integers · Hard
+
+### Greedy · 11 题
+
+- [0921](0921-minimum-add-to-make-parentheses-valid/README.md) Minimum Add to Make Parentheses Valid · Medium
+- [1541](1541-minimum-insertions-to-balance-a-parentheses-string/README.md) Minimum Insertions to Balance a Parentheses String · Medium
+- [1606](1606-find-servers-that-handled-most-number-of-requests/README.md) Find Servers That Handled Most Number of Requests · Hard
+- [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) Minimum Number of Food Buckets to Feed the Hamsters · Medium
+- [2567](2567-minimum-score-by-changing-two-elements/README.md) Minimum Score by Changing Two Elements · Medium
+- [2897](2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md) Apply Operations on Array to Maximize Sum of Squares · Hard
+- [3545](3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) Minimum Deletions for At Most K Distinct Characters · Easy
+- [3723](3723-maximize-sum-of-squares-of-digits/README.md) Maximize Sum of Squares of Digits · Medium
+- [3727](3727-maximum-alternating-sum-of-squares/README.md) Maximum Alternating Sum of Squares · Medium
+- [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) Maximum Product of Three Elements After One Replacement · Medium
+- [3789](3789-minimum-cost-to-acquire-required-items/README.md) Minimum Cost to Acquire Required Items · Medium
 
 ### Stack · 11 题
 
@@ -365,19 +384,6 @@
 - [2104](2104-sum-of-subarray-ranges/README.md) Sum of Subarray Ranges · Medium
 - [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) Maximum Twin Sum of a Linked List · Medium
 - [3561](3561-resulting-string-after-adjacent-removals/README.md) Resulting String After Adjacent Removals · Medium
-
-### Greedy · 10 题
-
-- [0921](0921-minimum-add-to-make-parentheses-valid/README.md) Minimum Add to Make Parentheses Valid · Medium
-- [1541](1541-minimum-insertions-to-balance-a-parentheses-string/README.md) Minimum Insertions to Balance a Parentheses String · Medium
-- [1606](1606-find-servers-that-handled-most-number-of-requests/README.md) Find Servers That Handled Most Number of Requests · Hard
-- [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) Minimum Number of Food Buckets to Feed the Hamsters · Medium
-- [2567](2567-minimum-score-by-changing-two-elements/README.md) Minimum Score by Changing Two Elements · Medium
-- [2897](2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md) Apply Operations on Array to Maximize Sum of Squares · Hard
-- [3723](3723-maximize-sum-of-squares-of-digits/README.md) Maximize Sum of Squares of Digits · Medium
-- [3727](3727-maximum-alternating-sum-of-squares/README.md) Maximum Alternating Sum of Squares · Medium
-- [3732](3732-maximum-product-of-three-elements-after-one-replacement/README.md) Maximum Product of Three Elements After One Replacement · Medium
-- [3789](3789-minimum-cost-to-acquire-required-items/README.md) Minimum Cost to Acquire Required Items · Medium
 
 ### Matrix · 8 题
 
@@ -461,6 +467,11 @@
 - [1267](1267-count-servers-that-communicate/README.md) Count Servers that Communicate · Medium
 - [3619](3619-count-islands-with-total-value-divisible-by-k/README.md) Count Islands With Total Value Divisible by K · Medium
 
+### Counting · 2 题
+
+- [1267](1267-count-servers-that-communicate/README.md) Count Servers that Communicate · Medium
+- [3545](3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) Minimum Deletions for At Most K Distinct Characters · Easy
+
 ### Geometry · 2 题
 
 - [0836](0836-rectangle-overlap/README.md) Rectangle Overlap · Easy
@@ -500,10 +511,6 @@
 ### Combinatorics · 1 题
 
 - [1621](1621-number-of-sets-of-k-non-overlapping-line-segments/README.md) Number of Sets of K Non-Overlapping Line Segments · Medium
-
-### Counting · 1 题
-
-- [1267](1267-count-servers-that-communicate/README.md) Count Servers that Communicate · Medium
 
 ### Data Stream · 1 题
 

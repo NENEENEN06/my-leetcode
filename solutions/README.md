@@ -4,13 +4,13 @@
 
 <!-- leetcode-index:start -->
 
-**共 85 道题** · Easy 26 · Medium 50 · Hard 9
+**共 86 道题** · Easy 26 · Medium 50 · Hard 10
 
 ## 快速跳转
 
-**按难度**：[Easy 26](#easy--26-题) · [Medium 50](#medium--50-题) · [Hard 9](#hard--9-题)
+**按难度**：[Easy 26](#easy--26-题) · [Medium 50](#medium--50-题) · [Hard 10](#hard--10-题)
 
-**按算法**：[Array 45](#array--45-题) · [String 29](#string--29-题) · [Math 23](#math--23-题) · [Hash Table 14](#hash-table--14-题) · [Dynamic Programming 12](#dynamic-programming--12-题) · [Sorting 12](#sorting--12-题) · [Greedy 11](#greedy--11-题) · [Stack 11](#stack--11-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Counting 2](#counting--2-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Monotonic Stack 1](#monotonic-stack--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
+**按算法**：[Array 45](#array--45-题) · [String 30](#string--30-题) · [Math 23](#math--23-题) · [Hash Table 15](#hash-table--15-题) · [Dynamic Programming 13](#dynamic-programming--13-题) · [Sorting 12](#sorting--12-题) · [Greedy 11](#greedy--11-题) · [Stack 11](#stack--11-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Counting 2](#counting--2-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Monotonic Stack 1](#monotonic-stack--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
 
 > 找某题：浏览器里 `Ctrl+F` 直接搜题号（如 `0835`），或点下表里的题号进入题解。
 
@@ -55,6 +55,7 @@
 | [2130](2130-maximum-twin-sum-of-a-linked-list/README.md) | Maximum Twin Sum of a Linked List | Medium | Linked List, Two Pointers, Stack |
 | [2243](2243-calculate-digit-sum-of-a-string/README.md) | Calculate Digit Sum of a String | Easy | String, Simulation |
 | [2256](2256-minimum-average-difference/README.md) | Minimum Average Difference | Medium | Array, Prefix Sum |
+| [2262](2262-total-appeal-of-a-string/README.md) | Total Appeal of A String | Hard | Hash Table, String, Dynamic Programming |
 | [2265](2265-count-nodes-equal-to-average-of-subtree/README.md) | Count Nodes Equal to Average of Subtree | Medium | Tree, Depth-First Search, Binary Tree |
 | [2267](2267-check-if-there-is-a-valid-parentheses-string-path/README.md) | Check if There Is a Valid Parentheses String Path | Hard | Array, Dynamic Programming, Matrix |
 | [2295](2295-replace-elements-in-an-array/README.md) | Replace Elements in an Array | Medium | Array, Hash Table, Simulation |
@@ -104,7 +105,7 @@
 | [3963](3963-create-grid-with-exactly-one-path/README.md) | Create Grid With Exactly One Path | Easy | Matrix |
 | [3983](3983-subsequence-after-one-replacement/README.md) | Subsequence After One Replacement | Medium | Two Pointers, String |
 
-共 85 道题。
+共 86 道题。
 
 ## 按难度
 
@@ -190,12 +191,13 @@
 - [3942](3942-minimum-operations-to-sort-a-permutation/README.md) Minimum Operations to Sort a Permutation · Array
 - [3983](3983-subsequence-after-one-replacement/README.md) Subsequence After One Replacement · Two Pointers, String
 
-### Hard · 9 题
+### Hard · 10 题
 
 - [0115](0115-distinct-subsequences/README.md) Distinct Subsequences · String, Dynamic Programming
 - [0940](0940-distinct-subsequences-ii/README.md) Distinct Subsequences II · String, Dynamic Programming
 - [1606](1606-find-servers-that-handled-most-number-of-requests/README.md) Find Servers That Handled Most Number of Requests · Array, Greedy, Heap (Priority Queue), Ordered Set
 - [2097](2097-valid-arrangement-of-pairs/README.md) Valid Arrangement of Pairs · Graph, Eulerian Path, Depth-First Search
+- [2262](2262-total-appeal-of-a-string/README.md) Total Appeal of A String · Hash Table, String, Dynamic Programming
 - [2267](2267-check-if-there-is-a-valid-parentheses-string-path/README.md) Check if There Is a Valid Parentheses String Path · Array, Dynamic Programming, Matrix
 - [2301](2301-match-substring-after-replacement/README.md) Match Substring After Replacement · Array, Hash Table, String, String Matching
 - [2897](2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md) Apply Operations on Array to Maximize Sum of Squares · Bit Manipulation, Greedy, Array, Hash Table
@@ -252,7 +254,7 @@
 - [3904](3904-smallest-stable-index-ii/README.md) Smallest Stable Index II · Medium
 - [3942](3942-minimum-operations-to-sort-a-permutation/README.md) Minimum Operations to Sort a Permutation · Medium
 
-### String · 29 题
+### String · 30 题
 
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Medium
 - [0020](0020-valid-parentheses/README.md) Valid Parentheses · Easy
@@ -271,6 +273,7 @@
 - [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) Minimum Number of Food Buckets to Feed the Hamsters · Medium
 - [2124](2124-check-if-all-as-appears-before-all-bs/README.md) Check if All A's Appears Before All B's · Easy
 - [2243](2243-calculate-digit-sum-of-a-string/README.md) Calculate Digit Sum of a String · Easy
+- [2262](2262-total-appeal-of-a-string/README.md) Total Appeal of A String · Hard
 - [2301](2301-match-substring-after-replacement/README.md) Match Substring After Replacement · Hard
 - [2409](2409-count-days-spent-together/README.md) Count Days Spent Together · Easy
 - [2914](2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) Minimum Number of Changes to Make Binary String Beautiful · Medium
@@ -310,12 +313,13 @@
 - [3876](3876-construct-uniform-parity-array-ii/README.md) Construct Uniform Parity Array II · Medium
 - [3886](3886-sum-of-sortable-integers/README.md) Sum of Sortable Integers · Hard
 
-### Hash Table · 14 题
+### Hash Table · 15 题
 
 - [0001](1-two-sum/README.md) Two Sum · Easy
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Medium
 - [1477](1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/README.md) Find Two Non-overlapping Sub-arrays Each With Target Sum · Medium
 - [1807](1807-evaluate-the-bracket-pairs-of-a-string/README.md) Evaluate the Bracket Pairs of a String · Medium
+- [2262](2262-total-appeal-of-a-string/README.md) Total Appeal of A String · Hard
 - [2295](2295-replace-elements-in-an-array/README.md) Replace Elements in an Array · Medium
 - [2301](2301-match-substring-after-replacement/README.md) Match Substring After Replacement · Hard
 - [2747](2747-count-zero-request-servers/README.md) Count Zero Request Servers · Medium
@@ -327,7 +331,7 @@
 - [3545](3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) Minimum Deletions for At Most K Distinct Characters · Easy
 - [3551](3551-minimum-swaps-to-sort-by-digit-sum/README.md) Minimum Swaps to Sort by Digit Sum · Medium
 
-### Dynamic Programming · 12 题
+### Dynamic Programming · 13 题
 
 - [0022](0022-generate-parentheses/README.md) Generate Parentheses · Medium
 - [0115](0115-distinct-subsequences/README.md) Distinct Subsequences · Hard
@@ -336,6 +340,7 @@
 - [1524](1524-number-of-sub-arrays-with-odd-sum/README.md) Number of Sub-arrays With Odd Sum · Medium
 - [1621](1621-number-of-sets-of-k-non-overlapping-line-segments/README.md) Number of Sets of K Non-Overlapping Line Segments · Medium
 - [2086](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) Minimum Number of Food Buckets to Feed the Hamsters · Medium
+- [2262](2262-total-appeal-of-a-string/README.md) Total Appeal of A String · Hard
 - [2267](2267-check-if-there-is-a-valid-parentheses-string-path/README.md) Check if There Is a Valid Parentheses String Path · Hard
 - [3041](3041-maximize-consecutive-elements-in-an-array-after-modification/README.md) Maximize Consecutive Elements in an Array After Modification · Hard
 - [3524](3524-find-x-value-of-array-i/README.md) Find X Value of Array I · Medium

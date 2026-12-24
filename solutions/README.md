@@ -4,13 +4,13 @@
 
 <!-- leetcode-index:start -->
 
-**共 86 道题** · Easy 26 · Medium 50 · Hard 10
+**共 87 道题** · Easy 26 · Medium 51 · Hard 10
 
 ## 快速跳转
 
-**按难度**：[Easy 26](#easy--26-题) · [Medium 50](#medium--50-题) · [Hard 10](#hard--10-题)
+**按难度**：[Easy 26](#easy--26-题) · [Medium 51](#medium--51-题) · [Hard 10](#hard--10-题)
 
-**按算法**：[Array 45](#array--45-题) · [String 30](#string--30-题) · [Math 23](#math--23-题) · [Hash Table 15](#hash-table--15-题) · [Dynamic Programming 13](#dynamic-programming--13-题) · [Sorting 12](#sorting--12-题) · [Greedy 11](#greedy--11-题) · [Stack 11](#stack--11-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Counting 2](#counting--2-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Monotonic Stack 1](#monotonic-stack--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
+**按算法**：[Array 45](#array--45-题) · [String 30](#string--30-题) · [Math 24](#math--24-题) · [Hash Table 15](#hash-table--15-题) · [Dynamic Programming 13](#dynamic-programming--13-题) · [Sorting 12](#sorting--12-题) · [Greedy 11](#greedy--11-题) · [Stack 11](#stack--11-题) · [Matrix 8](#matrix--8-题) · [Depth-First Search 6](#depth-first-search--6-题) · [Enumeration 5](#enumeration--5-题) · [Simulation 5](#simulation--5-题) · [Binary Search 4](#binary-search--4-题) · [Prefix Sum 4](#prefix-sum--4-题) · [Sliding Window 4](#sliding-window--4-题) · [Two Pointers 4](#two-pointers--4-题) · [Bit Manipulation 3](#bit-manipulation--3-题) · [Breadth-First Search 3](#breadth-first-search--3-题) · [Union-Find 3](#union-find--3-题) · [Counting 2](#counting--2-题) · [Geometry 2](#geometry--2-题) · [Heap (Priority Queue) 2](#heap-priority-queue--2-题) · [Linked List 2](#linked-list--2-题) · [Tree 2](#tree--2-题) · [Backtracking 1](#backtracking--1-题) · [BFS 1](#bfs--1-题) · [Binary Indexed Tree 1](#binary-indexed-tree--1-题) · [Binary Tree 1](#binary-tree--1-题) · [Brainteaser 1](#brainteaser--1-题) · [Combinatorics 1](#combinatorics--1-题) · [Data Stream 1](#data-stream--1-题) · [Design 1](#design--1-题) · [Eulerian Path 1](#eulerian-path--1-题) · [Graph 1](#graph--1-题) · [Monotonic Stack 1](#monotonic-stack--1-题) · [Number Theory 1](#number-theory--1-题) · [Ordered Set 1](#ordered-set--1-题) · [Prefix/Suffix Preprocessing 1](#prefix-suffix-preprocessing--1-题) · [Recursion 1](#recursion--1-题) · [Segment Tree 1](#segment-tree--1-题) · [String Matching 1](#string-matching--1-题)
 
 > 找某题：浏览器里 `Ctrl+F` 直接搜题号（如 `0835`），或点下表里的题号进入题解。
 
@@ -24,6 +24,7 @@
 | [0020](0020-valid-parentheses/README.md) | Valid Parentheses | Easy | String, Stack |
 | [0022](0022-generate-parentheses/README.md) | Generate Parentheses | Medium | String, Dynamic Programming, Backtracking |
 | [0115](0115-distinct-subsequences/README.md) | Distinct Subsequences | Hard | String, Dynamic Programming |
+| [0319](0319-bulb-switcher/README.md) | Bulb Switcher | Medium | Math, Brainteaser |
 | [0453](0453-minimum-moves-to-equal-array-elements/README.md) | Minimum Moves to Equal Array Elements | Medium | Array, Math |
 | [0462](0462-minimum-moves-to-equal-array-elements/README.md) | Minimum Moves to Equal Array Elements II | Medium | Array, Math, Sorting |
 | [0835](0835-image-overlap/README.md) | Image Overlap | Medium | Array, Matrix |
@@ -105,7 +106,7 @@
 | [3963](3963-create-grid-with-exactly-one-path/README.md) | Create Grid With Exactly One Path | Easy | Matrix |
 | [3983](3983-subsequence-after-one-replacement/README.md) | Subsequence After One Replacement | Medium | Two Pointers, String |
 
-共 86 道题。
+共 87 道题。
 
 ## 按难度
 
@@ -138,11 +139,12 @@
 - [3903](3903-smallest-stable-index-i/README.md) Smallest Stable Index I · Array, Prefix Sum
 - [3963](3963-create-grid-with-exactly-one-path/README.md) Create Grid With Exactly One Path · Matrix
 
-### Medium · 50 题
+### Medium · 51 题
 
 - [0002](0002-add-two-numbers/README.md) Add Two Numbers · Linked List, Math, Recursion
 - [0003](0003-longest-substring-without-repeating-characters/README.md) Longest Substring Without Repeating Characters · Hash Table, String, Sliding Window
 - [0022](0022-generate-parentheses/README.md) Generate Parentheses · String, Dynamic Programming, Backtracking
+- [0319](0319-bulb-switcher/README.md) Bulb Switcher · Math, Brainteaser
 - [0453](0453-minimum-moves-to-equal-array-elements/README.md) Minimum Moves to Equal Array Elements · Array, Math
 - [0462](0462-minimum-moves-to-equal-array-elements/README.md) Minimum Moves to Equal Array Elements II · Array, Math, Sorting
 - [0835](0835-image-overlap/README.md) Image Overlap · Array, Matrix
@@ -287,9 +289,10 @@
 - [3884](3884-first-matching-character-from-both-ends/README.md) First Matching Character From Both Ends · Easy
 - [3983](3983-subsequence-after-one-replacement/README.md) Subsequence After One Replacement · Medium
 
-### Math · 23 题
+### Math · 24 题
 
 - [0002](0002-add-two-numbers/README.md) Add Two Numbers · Medium
+- [0319](0319-bulb-switcher/README.md) Bulb Switcher · Medium
 - [0453](0453-minimum-moves-to-equal-array-elements/README.md) Minimum Moves to Equal Array Elements · Medium
 - [0462](0462-minimum-moves-to-equal-array-elements/README.md) Minimum Moves to Equal Array Elements II · Medium
 - [0836](0836-rectangle-overlap/README.md) Rectangle Overlap · Easy
@@ -512,6 +515,10 @@
 ### Binary Tree · 1 题
 
 - [2265](2265-count-nodes-equal-to-average-of-subtree/README.md) Count Nodes Equal to Average of Subtree · Medium
+
+### Brainteaser · 1 题
+
+- [0319](0319-bulb-switcher/README.md) Bulb Switcher · Medium
 
 ### Combinatorics · 1 题
 
